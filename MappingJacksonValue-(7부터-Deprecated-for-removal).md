@@ -2,6 +2,6 @@
 - 동일한 Model을 Endpoint마다 다르게 설정하는 기능 구현
 
 2. 대안
-1) JsonView
+   1) JsonView
 
-2) 
+   2) 
